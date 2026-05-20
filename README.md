@@ -1,43 +1,53 @@
-# Amazon Sales Data Analysis Project
+# Amazon Sales Data Analysis Dashboard
 
-## Overview
-This project analyzes Amazon sales data using Python and Microsoft Excel to generate meaningful business insights and visual dashboards.
+## Project Overview
+This project analyzes Amazon sales data using Microsoft Excel and Python.  
+The objective is to transform raw sales data into meaningful business insights using data cleaning, pivot tables, charts, and interactive dashboards.
 
-## Project Files
-- `Amazon_sales_dataset.xlsx` → Raw sales dataset
-- `Amazon_sales_dataset_cleaning.ipynb` → Data cleaning and analysis notebook
-- `Amazon_sales.py` → Python analysis script
-- `Amazon_Sale2.py` → Additional analysis script
-- `Figure_1.png` → Visualization output
-- `Figure_2.png` → Visualization output
+## Project Features
+- Data Cleaning and Preparation
+- Sales Analysis using Pivot Tables
+- Quantity and Revenue Tracking
+- City-wise Product Analysis
+- Interactive Dashboard Creation
+- Data Visualization using Charts
 
-## Technologies Used
+## Tools & Technologies
+- Microsoft Excel
 - Python
 - Pandas
-- Matplotlib
 - Jupyter Notebook
-- Microsoft Excel
+- Pivot Tables
+- Dashboard Design
 
-## Features
-- Data Cleaning
-- Sales Analysis
-- Pivot Table Reporting
-- Data Visualization
-- Dashboard Creation
+## Dataset Columns
+- Order ID
+- Product
+- Category
+- Price
+- Quantity
+- Customer
+- City
 
-## Visualizations
+## Dashboard Insights
+- Total Sales by Product
+- Product Quantity Analysis
+- City-wise Product Distribution
+- Revenue Analysis
 
-### Sales Analysis Chart
-![Chart 1](Figure_1.png)
+## Project Screenshots
 
-### Product Performance Chart
-![Chart 2](Figure_2.png)
+### Raw Dataset
+![Dataset](Figure_1.png)
 
-## Key Insights
-- Product-wise sales trends
-- Revenue analysis
-- Customer purchasing behavior
-- Business performance tracking
+### Pivot Table Analysis
+![Pivot](Figure_2.png)
+
+### Dashboard
+(Add dashboard screenshot here)
 
 ## Author
-Anas Alam
+**Anas Alam**
+
+## GitHub Repository Purpose
+This project is created for learning, portfolio building, and job demonstration purposes.
