@@ -50,4 +50,4 @@ The objective is to transform raw sales data into meaningful business insights u
 **Anas Alam**
 
 ## GitHub Repository Purpose
-This project is created for learning, portfolio building, and job demonstration purposes.
+This project is created for learning, portfolio building.
